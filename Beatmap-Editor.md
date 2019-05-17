@@ -61,16 +61,27 @@ Welcome to the _Melody of Nature_ Beatmap Editor manual. This manual will show y
   * Sample Start Time: The start time of the sample that plays when the player hovers over the song in the **Song Selection** screen.
   * Sample Length Time: How long the sample plays from the sample start time when the player hovers over the song in the **Song Selection** screen. The length cannot go past the end of the song.
   * BPM: **MANDATORY**. The BPM (beats per minute) must be correct as it determines note generation.
-<p align="center>
+<p align="center">
   <img src="https://user-images.githubusercontent.com/36761666/57911529-38903f00-78b2-11e9-8fdf-047c2746b7a8.jpg">
 </p>
 
 11. Click **Start Recording** to start recording.
 
 12. Once the "RECORDING" text has appeared, press the note keys to spawn notes when you want and the up and down arrow keys to change lanes.**NOTE**: the top and bottom lanes are **Empowered** lanes.
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/36761666/57911530-38903f00-78b2-11e9-9916-15f5cee295cb.jpg">
+</p>
 
 13. You can exit Play mode once the "RECORDING FINISHED" text has appeared.
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/36761666/57911531-3928d580-78b2-11e9-8341-72b6fdef02ab.jpg">
+  <br />
+  <img src="https://user-images.githubusercontent.com/36761666/57911532-3928d580-78b2-11e9-9578-7c9ce9b27441.jpg">
+</p>
 
 14. Find the .mn file in the folder we have created.
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/36761666/57911533-39c16c00-78b2-11e9-9df8-3d37f90cfa9f.jpg">
+</p>
 
 And there you have it, you've created a beatmap for _Melody of Nature_. Place the folder in My Documents > Melody of Nature > Songs and it should run.
